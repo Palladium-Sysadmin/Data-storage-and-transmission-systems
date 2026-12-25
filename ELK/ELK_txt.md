@@ -12,7 +12,7 @@
 
 Задание 1. Elasticsearch
 
-выполнение: 1.3 [ELK/Image/Zd_1.3_Задание_1_Elasticsearch.png]
+выполнение: 1.3 [ ELK/Image/Zd_1.3_Задание_1_Elasticsearch.png ]
 
 Дополнительно:
 
