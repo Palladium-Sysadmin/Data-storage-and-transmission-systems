@@ -44,10 +44,10 @@ Zd_3.1.png
 
 Заключительно: 
 
-Zd_3.2_Задание 3_Logstash_Nginx.png 
+Zd_3.2_Задание 3_Logstash_Nginx.png
 ![Задание 3. Logstash](Image/Zd_3.2_Задание 3_Logstash_Nginx.png)
 
-Zd_3.3_Задание 3_Logstash_Nginx.png 
+Zd_3.3_Задание 3_Logstash_Nginx.png
 ![Задание 3. Logstash](Image/Zd_3.3_Задание 3_Logstash_Nginx.png)
 
 ****************************************************************************************************
