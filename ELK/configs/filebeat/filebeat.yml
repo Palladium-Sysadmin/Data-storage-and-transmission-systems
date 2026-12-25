@@ -1,1 +1,21 @@
+filebeat.inputs:
+  - type: log
+    enabled: true
+    paths:
+      - /var/log/app/access.log
+
+    fields:
+      service: log_gen
+
+#output.logstash:
+  #enabled: true
+  #hosts: ["logstash:5044"] 
+
+output.elasticsearch:
+  hosts: ["elasticsearch:9200"]
+  index: "filebeat-nginx-%{+yyyy.MM.dd}"
+
+setup.template.name: "filebeat-nginx"
+setup.template.pattern: "filebeat-nginx-*"
+setup.ilm.enabled: false
 
