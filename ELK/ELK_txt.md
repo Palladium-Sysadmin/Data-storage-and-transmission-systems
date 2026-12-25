@@ -14,25 +14,24 @@
 
 Начало:
 
-Zd_1.1.png ![Задание 1 Elasticsearch](Image/Zd_1.1.png)
-Zd_1.2.png ![Задание 1 Elasticsearch](Image/Zd_1.2.png)
+Zd_1.1.png 
+![Задание 1 Elasticsearch](Image/Zd_1.1.png)
+Zd_1.2.png 
+![Задание 1 Elasticsearch](Image/Zd_1.2.png)
 
 Заключительно: 
 
-Zd_1.3_Задание_1_Elasticsearch.png ![Задание 1 Elasticsearch](Image/Zd_1.3_Задание_1_Elasticsearch.png)
+Zd_1.3_Задание_1_Elasticsearch.png 
+![Задание 1 Elasticsearch](Image/Zd_1.3_Задание_1_Elasticsearch.png)
 
 ****************************************************************************************************
 
 Задание 2. Kibana
-
-Начало:
-
-Zd_1.1.png 
-Zd_1.2.png 
-
+ 
 Заключительно: 
 
-Zd_1.3_Задание_1_Elasticsearch.png
+Zd_2.2_Задание_2_Kibana.png 
+![Задание 2. Kibana](Image/Zd_2.2_Задание_2_Kibana.png)
 
 ****************************************************************************************************
 
@@ -40,12 +39,16 @@ Zd_1.3_Задание_1_Elasticsearch.png
 
 Начало:
 
-Zd_1.1.png 
-Zd_1.2.png 
+Zd_3.1.png 
+![Задание 3. Logstash](Image/Zd_3.1.png)
 
 Заключительно: 
 
-Zd_1.3_Задание_1_Elasticsearch.png
+Zd_3.2_Задание 3_Logstash_Nginx.png 
+![Задание 3. Logstash](Image/Zd_3.2_Задание 3_Logstash_Nginx.png)
+
+Zd_3.3_Задание 3_Logstash_Nginx.png 
+![Задание 3. Logstash](Image/Zd_3.3_Задание 3_Logstash_Nginx.png)
 
 ****************************************************************************************************
 
@@ -53,11 +56,14 @@ Zd_1.3_Задание_1_Elasticsearch.png
 
 Начало:
 
-Zd_1.1.png 
-Zd_1.2.png 
+Zd_4.1.png  
+![Задание 3. Logstash](Image/Zd_4.1.png)
 
 Заключительно: 
 
-Zd_1.3_Задание_1_Elasticsearch.png
+Zd_4.2_Задание_4_Filebeat.png
+![Задание 3. Logstash](Image/Zd_4.2_Задание_4_Filebeat.png)
+Zd_4.3_Задание_4_Filebeat.png
+![Задание 3. Logstash](Image/Zd_4.3_Задание_4_Filebeat.png)
 
 ****************************************************************************************************
