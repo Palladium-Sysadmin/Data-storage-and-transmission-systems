@@ -12,7 +12,7 @@
 
 Задание 1. Elasticsearch
 
-выполнение: 1.3 ![Задание 1 Elasticsearch](Image/Zd_1.3_Задание_1_Elasticsearch.png)
+выполнение: Zd_1.3_Задание_1_Elasticsearch.png ![Задание 1 Elasticsearch](Image/Zd_1.3_Задание_1_Elasticsearch.png)
 
 Дополнительно:
 
