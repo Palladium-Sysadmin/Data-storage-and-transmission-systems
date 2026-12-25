@@ -15,6 +15,8 @@
 выполнение: Zd_1.3_Задание_1_Elasticsearch.png ![Задание 1 Elasticsearch](Image/Zd_1.3_Задание_1_Elasticsearch.png)
 
 Дополнительно:
+Zd_1.1.png ![Задание 1 Elasticsearch](Image/Zd_1.1.png)
+Zd_1.2.png ![Задание 1 Elasticsearch](Image/Zd_1.2.png)
 
 ****************************************************************************************************
 
