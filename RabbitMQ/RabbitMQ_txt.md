@@ -51,8 +51,11 @@ Zd_3.5_rab.png
 Шаг_3
 
 Zd_3_txt_1
+
 ![Задание 3 RabbitMQ](Rab_img/Zd_3_txt_1)
+
 Zd_3_txt_2
+
 ![Задание 3 RabbitMQ](Rab_img/Zd_3_txt_2)
 
 Шаг_4
