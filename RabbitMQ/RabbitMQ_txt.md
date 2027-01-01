@@ -14,7 +14,7 @@
 
 Zd_1.0.png 
 
-![Задание 1 Установка RabbitMQ](RabbitMQ/img/Zd_1.0.png)
+![Задание 1 Установка RabbitMQ](Data-storage-and-transmission-systems/RabbitMQ/img/Zd_1.0.png)
 
 Zd_1.1.png 
 
