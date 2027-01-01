@@ -17,11 +17,11 @@ Zd_1.0.png
 Заключительно: 
 
 Zd_1.3_Задание_1_Elasticsearch.png 
-![Задание 1 RabbitMQ](RabbitMQ/Rab_img/Zd_1.0_rab.png)
+![Задание 1 Установка RabbitMQ](Rab_img/Zd_1.0_rab.png)
 
 Zd_1.1.png 
 
-![Задание 1 Установка RabbitMQ](RabbitMQ/Rab_img/Zd_1.1_rab.png)
+![Задание 1 RabbitMQ](Rab_img/Zd_1.1_rab.png)
 
 ****************************************************************************************************
 
