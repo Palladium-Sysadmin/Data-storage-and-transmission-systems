@@ -52,11 +52,11 @@ Zd_3.5_rab.png
 
 Zd_3_txt_1
 
-![Задание 3 RabbitMQ](Rab_img/Zd_3_txt_1)
+![вывод в консоле_№1](Rab_img/Zd_3_txt_1)
 
 Zd_3_txt_2
 
-![Задание 3 RabbitMQ](Rab_img/Zd_3_txt_2)
+![вывод в консоле_№2](Rab_img/Zd_3_txt_2)
 
 Шаг_4
 
