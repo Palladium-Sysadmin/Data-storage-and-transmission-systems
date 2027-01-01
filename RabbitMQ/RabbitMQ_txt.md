@@ -38,4 +38,22 @@ Zd_2.6_rab.png
 
 Задание 3:
 
+Шаг_1:
+Zd_3.4_rab.png
+![Задание 3 RabbitMQ](Rab_img/Zd_3.4_rab.png)
+
+Шаг_2
+Zd_3.5_rab.png
+![Задание 3 RabbitMQ](Rab_img/Zd_3.5_rab.png)
+
+Шаг_3
+
+
+
+Шаг_4
+Zd_3.6_rab.png
+![Задание 3 RabbitMQ](Rab_img/Zd_3.6_rab.png)
+
+Zd_3.7_rab.png
+![Задание 3 RabbitMQ](Rab_img/Zd_3.7_rab.png)
 ****************************************************************************************************
