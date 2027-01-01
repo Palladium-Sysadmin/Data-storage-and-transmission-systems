@@ -4,7 +4,7 @@
 
 ****************************************************************************************************
 
-учебный материал: https://github.com/ortariot/RabbitMQ-lession
+Учебный материал: https://github.com/ortariot/RabbitMQ-lession
 
 Домашнее задание к занятию "Очереди RabbitMQ": https://github.com/netology-code/sdb-homeworks/blob/main/11-04.md
 
